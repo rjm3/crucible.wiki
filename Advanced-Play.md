@@ -77,7 +77,7 @@ Perks are where your character's specialization is really going to come into for
 
 ## _Basic In-game Commands and the Tab Menu_
 ### Chat Commands
-All Tribes RPG variants make use of the chat window (default "T" in Crucible, default "P" in Tribes Repack) to cast spells, look up items, and the like. Such commands are always prefixed with a pound sign "#". After spawning, you'll immediately want to type "#defaulttalk #g" in chat to set your default chat channel to the whole server. These commands work in both Phantom Worlds and Crucible unless otherwise noted. Other important commands include:
+All Tribes RPG variants make use of the chat window (default **_T_** in Crucible) to cast spells, look up items, and the like. Such commands are always prefixed with a pound sign "#". After spawning, you'll immediately want to type "#defaulttalk #g" in chat to set your default chat channel to the whole server. These commands work in both Phantom Worlds and Crucible unless otherwise noted. Other important commands include:
 
 * **_#set_** This is a very important one. If you hit "0" (zero), you'll get a list of keys that can be used with this command. You can use #set to cast spells (e.g.: "#set f #cast fireball") or activate skill-based attacks and abilities ("#set 1 #hide"; "#set b #cleave"). The commands listed below can be used with #set unless otherwise noted.
 
