@@ -102,14 +102,14 @@ All Tribes RPG variants make use of the chat window (default "T" in Crucible, de
 * **_#salvageall_** **BE VERY CAREFUL with this.** This will salvage everything in your backpack that isn't on your No Sale list (light blue; see Tab Menu section below). The resulting materials are used in crafting and smithing.**
 
 ### The Tab Menu
-The TAB menu is where everything that doesn't involve bashing (or melting or piercing or slashing or...) skulls is done. Below is a picture of the TAB menu's front page:
+The **_TAB_** menu is where everything that doesn't involve bashing (or melting or piercing or slashing or...) skulls is done.
 
 Most of these are self-explanatory, but a few nuances of control may not be:
 
-Your equipped items menu can be accessed with "G" by default. You can't yet directly swap items from your backpack and your equipped item slots, so you'll need to go here to unequip the item that you're replacing.
+Your equipped items menu can be accessed with **_G_** by default. You can't yet directly swap items from your backpack and your equipped item slots, so you'll need to go here to unequip the item that you're replacing.
 
-Your Backpack (access directly with "I") contains all of your unequipped items, loot, potions, etc. Items that are colored light blue are on your No Sale list and cannot be sold or salvaged with #sellall and #salvageall respectively. The can still be stored at the bank and remain on your no sale list until you remove them. You can have a maximum of 25 items on your No Sale list. Access this list by typing #nosale, which will allow you to remove items from the list.
+Your Backpack (access directly with **_I_**) contains all of your unequipped items, loot, potions, etc. Items that are colored light blue are on your No Sale list and cannot be sold or salvaged with **_#sellall_** and **_#salvageall_** respectively. The can still be stored at the bank and remain on your no sale list until you remove them. You can have a maximum of 25 items on your **_No Sale list_**. Access this list by typing **_#nosale_**, which will allow you to remove items from the list.
 
-Crafting is done with the crafting table. If you want to combine two items – say, a Knife and an Altering Relic to randomize the Knife's stats – then you'd select the Knife in the backpack, hit "Add to craft", do the same for the Altering Relic, and then "Complete" the craft on the crafting table. Crafting with salvaged materials is done with the Smithing / Crafting menu and selecting the item. Once you hit a specific item type such as "Piercing" under "Weapon", the craft will immediately begin and consume the required materials!.
+Crafting is done with the crafting table. If you want to combine two items – say, a **_Knife_** and an **_Altering Relic_** to randomize the Knife's stats – then you'd select the Knife in the backpack, hit **_Add to craft_**, do the same for the Altering Relic and then **_Complete_** the craft on the crafting table. Crafting with salvaged materials is done with the **_Smithing / Crafting menu_** and selecting the item. Once you hit a specific item type such as **_Piercing_** under **_Weapon_**, the craft will immediately begin and consume the required materials!.
 
-When navigating the SPELLS menu, it's generally easiest to use the "#w" command for a spell name (remember the format: "#w spellstrike1", "#w spellstrike2", and so on up the tiers) than to navigate to each one and hit "Info".
+When navigating the SPELLS menu, it's generally easiest to use the **_#w_** command for a spell name (remember the format: **_#w spellstrike1_**, **_#w spellstrike2_**, and so on up the tiers) than to navigate to each one and hit **_Info_**.
