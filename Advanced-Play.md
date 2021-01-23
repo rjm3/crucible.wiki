@@ -47,7 +47,7 @@ Your choices are these:
 > * 120 HP, 80 Mana
 > * A unique hybrid that works well for evasion / critical / physical defense characters.
 
-**_edit from rj:_** 2 Races have been added since: **_Nephilim_** (STR/INT) and **_Cambion_** (DEX/INT) that fill out all ability combo roles.
+**_edit:_** 2 Races have been added since: **_Nephilim_** (STR/INT) and **_Cambion_** (DEX/INT) that fill out all ability combo roles.
 
 The "low / medium / high" dictates not the flat amount of these attributes that you start with but rather the multiplier for the SP invested. "Low" means x0.8 and "high" means x1.2. For example, an Orc with "high" STR will have 120 effective STR for 100 SP invested. Note that you are not required to raise three or even two attributes – you can get by with raising only your primary attribute, but each item modifier in the game has an attribute associated with it and will require that attribute to equip (with the exception of weapons).
 
@@ -61,3 +61,36 @@ As soon as you spawn, hit tab, then 3 to access your skills menu. You start with
 Other skills will be important for your character besides these core investments. Literacy is required to benefit from the Master quests (head to the Quests section for more info). Weight Capacity affects not how much loot you can carry but the weight capacity of your armor (more on this later). Energy (mana pool is based on this) might not seem important to a non-caster, but you'll need some of it to cast your buffs from whatever magic school you choose. Wisdom and the Memory stat that it affects is discussed in the Spells section below.
 
 Required XP to level goes up every time. The math is Current Level * 1000, so a level 50 character requires 50,000 XP to level.
+
+## _Perks and Passives_
+You'll begin with 1 passive point and gain 1 passive point every level after that. Passive points are spent to gain passive bonuses to a wide variety of things including physical damage with specific weapon types, lifesteal, reduced Mana usage for spells, and so on. If you explore the perks list and select one, you'll get a breakdown of the passive's benefits.
+
+Be warned that passive respec points are currently very hard to come by, so spend carefully.
+
+* **_Regular Mods_** are mods that you get a portion of based on the number of points invested. "Archer" gives 40% increased archery weapon damage. The max number of points per passive varies, but most are 20 like Archer. That means this passive gives 2% increased archery weapon damage per point spent.
+* **_Max level_** mods are benefits given once the perk is maxed out – for Archer, that's an additional 10% archery weapon damage at 20 point investment.
+* **_Level-based_** mods are mods that you benefit from based on your character level. The math for what you'd get per point is ((Total Benefit / Your Level) / 20).
+
+Perks are where your character's specialization is really going to come into force. A tank would want shield block perks; a rogue focusing on DoT damage via poison would want poison damage perks and so on. Consider banking your first 10 – 15 perk points while you decide where you want your character to go. Note that passives based on specific damage types should probably be avoided – you can't be guaranteed to have a weapon that will deal that damagetype and you may not always want to cast damaging spells of that damagetype.
+
+**_edit:_** **_Damage stones_** were added since that allow you to socket a damage type into weapons
+
+## _Basic In-game Commands and the Tab Menu_
+### Chat Commands
+All Tribes RPG variants make use of the chat window (default "T" in Crucible, default "P" in Tribes Repack) to cast spells, look up items, and the like. Such commands are always prefixed with a pound sign "#". After spawning, you'll immediately want to type "#defaulttalk #g" in chat to set your default chat channel to the whole server. These commands work in both Phantom Worlds and Crucible unless otherwise noted. Other important commands include:
+
+* **_#set_** This is a very important one. If you hit "0" (zero), you'll get a list of keys that can be used with this command. You can use #set to cast spells (e.g.: "#set f #cast fireball") or activate skill-based attacks and abilities ("#set 1 #hide"; "#set b #cleave"). The commands listed below can be used with #set unless otherwise noted.
+
+* **_#meditate_** (default M): Start meditating when out of combat. Heal and mana potions are more effective in this state.
+* **_#wake_** (default N): Stop meditating.
+
+* **_#cast SPELLNAME_** Casts the named spell on you or your target.
+* **_#fav_** Accesses your favorite spells list. Clicking a spell on this menu will immediately cast the spell.
+* **_#addfav_** Adds the indicated spell (e.g.: "#addfav martialstudies4") to your favorites list for easy casting.
+* **_#rfav_** Removes the indicated spell (e.g.: "#rfav martialstudies4") from your favorites list.
+
+* **_#hide_** Hiding and Piercing-specific skill. Hide from enemies and players. Checked against Perception, which is only found on gear and buffs. If you attack from this state, you will be performing a sneak attack for 3x damage if the attack lands.*
+* **_#brawl_** A generic extra attack for melee weapons. The attack is at its most powerful and has the shortest cooldown when used with Martial Arts weapons. Has a 10% chance to stun the target and a very high chance to hit.
+* **_#cleave_** Slashing-related, based on Cleave skill. Your next attack will deal 1.5x damage and might cause bleeding if it lands.
+* **_#aim_** Archery-related, based on Aiming skill. Your next attack will deal 1.5x damage and almost always hit. Contrary to its name, this attack does not currently have a higher chance to hit than a normal attack.
+* **_#bash_** Bludgeoning-specific skill. Your next attack will deal 1.5x damage and have a chance to stun if it lands.
