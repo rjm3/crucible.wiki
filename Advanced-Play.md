@@ -1,6 +1,6 @@
-## _Advanced Play Guide_
+# _Advanced Play Guide_
 
-### _Introduction_
+## _Introduction_
 Welcome to Crucible RPG!
 
 For those of you familiar with Tribes RPG, be warned that Crucible is radically different from every other TRPG variant to date and only superficially resembles traditional TRPG.
@@ -11,7 +11,7 @@ In either case, CRU draws heavily from Anarchy Online, Path of Exile, Diablo, an
 
 For now, buckle up, enjoy the read, and welcome to the Crucible.
 
-### _Getting Started_
+## _Getting Started_
 If you've stumbled upon this thread and have no idea what in the blue hell I'm talking about, Crucible RPG is a total conversion of a total conversion mod for the original Starsiege: Tribes. First released in 2001, Tribes RPG has seen many, many different variations rise and fall across a great variety of servers over the years. At present, three servers currently exist: Phantom Worlds, Chrono RPG, and Crucible RPG. Phantom Worlds is the second longest-running TRPG server in existence and still sees active development and distribution. Crucible RPG is still heavily in-dev as of this writing (November 2015) and in a semi-closed beta phase.
 
 Starsiege: Tribes and its sequel Tribes 2 were made freeware in May 2004 in celebration of the then-upcoming release of Tribes: Vengeance. As a result, both of the downloads above include Starsiege: Tribes.
@@ -20,7 +20,7 @@ Once you've installed and run your new client, you'll be prompted to enter a nam
 
 Be advised that if you join a non-RPG server, that field will be visible in plaintext to everyone else in that server (In base Tribes, it's normally a field used for filling out your player profile when people select you in the TAB menu).
 
-### _Races, Classes, and Progression_
+## _Races, Classes, and Progression_
 When you log on to the CRU server for the first time, you'll immediately be prompted to choose a race. This choice is a pretty big deal for how your character is going to play out, but never fear – if you want to try something different, just create a new character in the Tribes client and reconnect to create a new character. There are no limits on how many alts you can have on this server.
 
 Remember to type "#defaulttalk #g" into chat to send your messages server-wide!
