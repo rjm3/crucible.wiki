@@ -83,14 +83,33 @@ All Tribes RPG variants make use of the chat window (default "T" in Crucible, de
 
 * **_#meditate_** (default M): Start meditating when out of combat. Heal and mana potions are more effective in this state.
 * **_#wake_** (default N): Stop meditating.
-
 * **_#cast SPELLNAME_** Casts the named spell on you or your target.
 * **_#fav_** Accesses your favorite spells list. Clicking a spell on this menu will immediately cast the spell.
 * **_#addfav_** Adds the indicated spell (e.g.: "#addfav martialstudies4") to your favorites list for easy casting.
 * **_#rfav_** Removes the indicated spell (e.g.: "#rfav martialstudies4") from your favorites list.
-
 * **_#hide_** Hiding and Piercing-specific skill. Hide from enemies and players. Checked against Perception, which is only found on gear and buffs. If you attack from this state, you will be performing a sneak attack for 3x damage if the attack lands.*
 * **_#brawl_** A generic extra attack for melee weapons. The attack is at its most powerful and has the shortest cooldown when used with Martial Arts weapons. Has a 10% chance to stun the target and a very high chance to hit.
 * **_#cleave_** Slashing-related, based on Cleave skill. Your next attack will deal 1.5x damage and might cause bleeding if it lands.
 * **_#aim_** Archery-related, based on Aiming skill. Your next attack will deal 1.5x damage and almost always hit. Contrary to its name, this attack does not currently have a higher chance to hit than a normal attack.
 * **_#bash_** Bludgeoning-specific skill. Your next attack will deal 1.5x damage and have a chance to stun if it lands.
+
+Other Useful Commands:
+* **_#w ITEMNAME_** This is the item and spell lookup function. In Crucible, this formatting can be strange. To look up the spell "Ninja I", for example, you will need to type "#w ninja1". The number in this case corresponds to the level of the spell. You can also #w skills ("#w Dark Magic") to get info on a skill's attribute distribution (more on this in the skills section).
+* **_#up_** Updates your passive modifiers. This happens automatically when changing zones, but do it if you invest passive points and don't plan on changing zones any time soon.
+* **_#merchants_** Displays the time til the next merchant stock refresh and randomization.
+* **_#recall_** If you happen to fall through the map or otherwise get stuck, this is the command to use. If you're falling and get a Z-velocity check failure, keep trying.
+* **_#sellall_** **BE VERY CAREFUL with this.** When you're standing near a merchant, this will sell everything in your backpack that isn't on your No Sale list (light blue; see Tab Menu section below).
+* **_#salvageall_** **BE VERY CAREFUL with this.** This will salvage everything in your backpack that isn't on your No Sale list (light blue; see Tab Menu section below). The resulting materials are used in crafting and smithing.**
+
+### The Tab Menu
+The TAB menu is where everything that doesn't involve bashing (or melting or piercing or slashing or...) skulls is done. Below is a picture of the TAB menu's front page:
+
+Most of these are self-explanatory, but a few nuances of control may not be:
+
+Your equipped items menu can be accessed with "G" by default. You can't yet directly swap items from your backpack and your equipped item slots, so you'll need to go here to unequip the item that you're replacing.
+
+Your Backpack (access directly with "I") contains all of your unequipped items, loot, potions, etc. Items that are colored light blue are on your No Sale list and cannot be sold or salvaged with #sellall and #salvageall respectively. The can still be stored at the bank and remain on your no sale list until you remove them. You can have a maximum of 25 items on your No Sale list. Access this list by typing #nosale, which will allow you to remove items from the list.
+
+Crafting is done with the crafting table. If you want to combine two items – say, a Knife and an Altering Relic to randomize the Knife's stats – then you'd select the Knife in the backpack, hit "Add to craft", do the same for the Altering Relic, and then "Complete" the craft on the crafting table. Crafting with salvaged materials is done with the Smithing / Crafting menu and selecting the item. Once you hit a specific item type such as "Piercing" under "Weapon", the craft will immediately begin and consume the required materials!.
+
+When navigating the SPELLS menu, it's generally easiest to use the "#w" command for a spell name (remember the format: "#w spellstrike1", "#w spellstrike2", and so on up the tiers) than to navigate to each one and hit "Info".
