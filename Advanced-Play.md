@@ -1,5 +1,24 @@
 # _Advanced Play Guide_
 
+This Guide was Provided by Draggun and may have a few things out of date
+
+## _Table Of Contents_
+* [Introduction](#introduction)
+* [Getting Started](#getting-started)
+* [Races, Classes, and Progression](#races-classes-and-progression)
+* [Skill Points](#skill-points)
+* [Perks and Passives](#perks-and-passives)
+* [Basic In-game Commands and the Tab Menu](#basic-in-game-commands-and-the-tab-menu)
+* [Chat Commands](#chat-commands)
+* [The Tab Menu](#the-tab-menu)
+* [Item Randomization](#item-randomization)
+* [Quality Level and Crafting](#quality-level-and-crafting]
+* [Tiers, Integrity, and Rarity](#tiers-integrity-and-rarity)
+* [The Skill System and Twinking](#the-skill-system-and-twinking)
+* [Spells, Buffs, and Memory](#spells-buffs-and-memory)
+* [The Tomes](#the-tomes)
+* [World Hopping](#world-hopping)
+
 ## _Introduction_
 **Welcome to Crucible RPG!**
 
@@ -220,9 +239,9 @@ As of this writing, Crucible RPG consists of 3 worlds on 3 separate but linked s
 
 The world that you begin on is the Forest world. The second world is the Desert world. The other two are WIP and will be the Jungle and Snow worlds. Each world is built for a specific level range:
 
-**_Forest_** 1 - 100
-**_Desert_** 100 - 200
-**_Jungle_** 200+ (speculative)
+* **_Forest_** 1 - 100
+* **_Desert_** 100 - 200
+* **_Jungle_** 200+ (speculative)
 
 You will stop receiving XP at the level "cap" for each world, though you can still level higher elsewhere and return to a lower world.
 
