@@ -161,5 +161,37 @@ Each of these weapons is cosmetically different, has a 3 second swing speed, and
 
 **_Rarity_** is yet another impactor of the rolls on item modifiers. As with basetype tiers, each step up in rarity increases all explicit and implicit rolls on an item by 5%. Items may drop at any of these rarities or they may be forced to a higher rarity with a **_Relic_** – see the next section for more details on Relics.
 
+## _The Skill System and Twinking_
+Point(s) of reference: Anarchy Online
+
+tl;dr: You get **_80 SP_** and **_1 Passive Point_** every level. Spend them wisely, as resets are very hard to come by right now. You need to meet an item's skill requirement to equip it, but not to keep it equipped.
+
+Access your skills by hitting **_tab_**, then 3, then a category. You'll see two numbers: the left number represents your SP investment and the right number represents your effective skill. Using a theoretical character that's raising Slashing as an example:
+
+**_(50) Slashing [175]_**
+
+I've invested **_50 SP_**, but I have effectively **_175 Slashing skill_**. Thus, any item requirement for 175 Slashing or less is met. If you equip an item that grants a numeric bonus to your Slashing skill, then that bonus will be added to the effective skill. This ties directly into the **_twinking_** system of CRU: you can temporarily buff skills and equip items you normally wouldn't be able to equip, remove the items that are buffing that skill, and the item will remain equipped.
+
+As an example, if I equip an item that gives me a +25 Slashing skill bonus, I'll have 200 effective Slashing. I equip a Slashing weapon requiring 190 skill, remove the item with the +25 bonus, and although my Slashing skill is only 175, the item remains equipped and usable. This opens up a wide array of possibilities for what you can equip and cast by juggling different **_Items_** and **_Buffs_**. Indeed, many spells increase certain skills temporarily (typically for an hour). Bonuses from those buffs can be used the same as item bonuses for twinking.
+
+Also note that every **_Skill_** is tied to one or more basic **_Attributes_** (**_Strength, Dexterity, Intelligence_**). This means that investing into the basic attributes that support a skill will also raise that skill at a certain ratio – this is called **_trickle_**. These extra points affect the effective skill level and aren't affected by other caps to SP investment. This is a great way to squeeze out just a few more points for a skill when you're capped for the level or out of SP (as gear and buffs with improve basic attributes will trigger trickle). Slashing is 100% supported by STR. **_10 points of STR will equal one extra point of Slashing_** in this case. To find out what attribute(s) affects a given skill, type **_#w skillname_** without any spaces.
+
+## _Spells, Buffs, and Memory_
+Point(s) of reference: Anarchy Online, MMOs in general
+
+**_Spells_** work somewhat differently in CRU: You don't start out "knowing" all spells and needing just the required skill. Upon creating a new character, hit Tab and go to your inventory: you'll see **_Crystal: Fireball_** and **_Crystal: Ironfist_**. These are **_Spell Crystals_** that you use in order to add a spell to your spellbook. Select and examine them (or use #w on the spell name) for info on the specific spell. Also check out the **_Spells_** section of the tab menu for a list of all spells in the game.
+
+Buffs are spells that you or someone else has cast on you. Like most RPGs, buffs improve stats and/or skills temporarily. In CRU, most buffs are between 45 minutes and 1 hour long.
+
+**_Memory_** is what gates buff stacking. If you hit Tab, 1, and 1, you'll see a stat called Memory listed as **_0 / 10_** by default. This represents your capacity for holding buffs. Every spell that provides a buff requires memory – for example, Ninja I (#w ninja1) takes up **_10 memory_** and will therefore be the only buff you can have running on you at that time. The **_Wisdom_** skill increases memory at a rough ratio of 10 skill per 1 memory capacity.
+
+Wisdom also permits you to wear **_Belts_** and **_Memory Stones_**. Belts are items that have no tiering or rarity but instead offer a substantial implicit bonus based on their QL as well as a minimum of three slots for memory stones. Memory stones increase your maximum memory baesd on their QL, and thus are a good way to open up more memory for buffs without having to invest heavily into Wisdom. Some examples of belts and their modifiers include but are not limited to:
+
+* **_Heavy Belt_** Max HP
+* **_Chain Belt_** Spell Base Damage
+* **_Light Belt_** Evasion
+* **_Holy Belt_** Healing
+
+I mentioned things like **_Crystal: Fireball_** earlier. This is again how you learn spells in CRU. Hit the magic vendor in **_Keldrin Encampment_**. You'll notice that she's selling a mixture of spellbooks, empty spellcrystals, and complete spellcrystals (such as Crystal: Fireball). In the world, a spell may drop as either a spellbook or a crystal. A spell must be turned into complete spellcrystal form before it can be learned. The spellbook + empty spellcrystal craft requires a mixture of **_Literacy_** and **_Magic Crafting_** in fairly high numbers. Unless you're investing SP into those two skills (ill-advised unless you're creating a tradeskill-specific character), you're going to have to rely on complete spellcrystals either dropping or being sold by the **_Magic Vendor_**.
 
 
