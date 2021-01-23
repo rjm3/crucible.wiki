@@ -1,4 +1,4 @@
-# Tribes Crucible RPG
+# _Tribes Crucible RPG_
 
 * [[Server Setup]]
 
