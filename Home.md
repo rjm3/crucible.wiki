@@ -15,6 +15,6 @@ Crucible RPG is a mod that I've worked on over quite a few years for one of the 
 ***
 
 ### _Jump To:_
-* **[[Server Setup]]**
-* **[[Play Guide]]**
+* [[Server Setup]]
+* [[Play Guide]]
 
