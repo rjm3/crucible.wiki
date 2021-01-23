@@ -194,4 +194,36 @@ Wisdom also permits you to wear **_Belts_** and **_Memory Stones_**. Belts are i
 
 I mentioned things like **_Crystal: Fireball_** earlier. This is again how you learn spells in CRU. Hit the **_Magic Vendor_** in **_Keldrin Encampment_**. You'll notice that she's selling a mixture of spellbooks, empty spellcrystals, and complete spellcrystals (such as Crystal: Fireball). In the world, a spell may drop as either a spellbook or a crystal. A spell must be turned into complete spellcrystal form before it can be learned. The spellbook + empty spellcrystal craft requires a mixture of **_Literacy_** and **_Magic Crafting_** in fairly high numbers. Unless you're investing SP into those two skills (ill-advised unless you're creating a tradeskill-specific character), you're going to have to rely on complete spellcrystals either dropping or being sold by the Magic Vendor.
 
+## _The Tomes_
 
+This is currently the only quest line in CRU.
+To the left of the cellar entrance is a house wherein you will find **_Delina_**, who wants you to enter the **_Cellars_** and retrieve a **_Goblin head_**.
+Upon returning to her at level 5 with goblin head in hand, she'll reward you with a weapon of your choice and a **_Mossy Tome_**. Hang on to this tome! At level 10, you'll want to visit one of three masters: **_Rogue, Mage, or Warrior_**.
+
+**_The Warrior Master's Outpost_**, directly Northwest of town.
+
+**_The Rogue Master's Camp_**, East-Southeast of town.
+
+**_The Mage Master's Tower_**. Follow the road South out of **_Keldrin Encampment_**. At the first fork, take a right.
+
+Each of these masters will offer you a choice: offensive or defensive. Your choice will determine what tome you get. These tomes offer a large array of powerful buffs that reinforce the archetype of the master you've chosen. As an example, the offense Warrior master tome gives you a good deal of physical damage, armor penetration, Primal magic, and the like. This first tome is not the only tome you're going to get - the masters give you rewards every ten levels, with upgraded tomes coming at **_30, 50, 80, and 100_**. The interim 10s offer a rare weapon or passive points.
+
+You may return to Delina with another goblin head to get the **_The Tomes_** quest again and choose another tome from another master – or the tome that you didn't get from your first master the first time around.
+
+These same masters in their respective structures are also present in the smaller, higher-level Desert world (and same with Jungle). See the next section for more info on moving to the Desert world.
+
+## _World Hopping_
+
+**_#travel_**
+
+As of this writing, Crucible RPG consists of 3 worlds on 3 separate but linked servers.
+
+The world that you begin on is the Forest world. The second world is the Desert world. The other two are WIP and will be the Jungle and Snow worlds. Each world is built for a specific level range:
+
+**_Forest_** 1 - 100
+**_Desert_** 100 - 200
+**_Jungle_** 200+ (speculative)
+
+You will stop receiving XP at the level "cap" for each world, though you can still level higher elsewhere and return to a lower world.
+
+For the purposes of the beta, the **_#travel_** command is how you'll travel between the worlds. At the proper launch, you'll be required to complete a quest for a key that will grant you access to the portals leading to each world.
