@@ -1,4 +1,5 @@
 # _Tribes Crucible RPG_
 
-* [[Server Setup]]
+* **[[Server Setup]]**
+* **[[Play Guide]]**
 
