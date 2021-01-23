@@ -10,6 +10,7 @@ Crucible RPG is a mod that I've worked on over quite a few years for one of the 
 * Passive Stats combined with Unique Spell Classes allow you to mix and match your Character build even further
 * Procedural Generation of Items allowing for different types of Loot
 * Balanced Game play, while not very difficult to play the game itself, different stats have an impact on how you play
+* Simplified Crafting system allowing you to build Items to the specifications you desire
 
 ***
 
