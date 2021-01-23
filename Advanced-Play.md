@@ -12,7 +12,7 @@ This Guide was Provided by Draggun and may have a few things out of date
 * [Chat Commands](#chat-commands)
 * [The Tab Menu](#the-tab-menu)
 * [Item Randomization](#item-randomization)
-* [Quality Level and Crafting](#quality-level-and-crafting]
+* [Quality Level and Crafting](#quality-level-and-crafting)
 * [Tiers, Integrity, and Rarity](#tiers-integrity-and-rarity)
 * [The Skill System and Twinking](#the-skill-system-and-twinking)
 * [Spells, Buffs, and Memory](#spells-buffs-and-memory)
