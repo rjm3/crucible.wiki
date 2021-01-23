@@ -93,7 +93,7 @@ All Tribes RPG variants make use of the chat window (default "T" in Crucible, de
 * **_#aim_** Archery-related, based on Aiming skill. Your next attack will deal 1.5x damage and almost always hit. Contrary to its name, this attack does not currently have a higher chance to hit than a normal attack.
 * **_#bash_** Bludgeoning-specific skill. Your next attack will deal 1.5x damage and have a chance to stun if it lands.
 
-Other Useful Commands:
+### Other Useful Commands
 * **_#w ITEMNAME_** This is the item and spell lookup function. In Crucible, this formatting can be strange. To look up the spell "Ninja I", for example, you will need to type "#w ninja1". The number in this case corresponds to the level of the spell. You can also #w skills ("#w Dark Magic") to get info on a skill's attribute distribution (more on this in the skills section).
 * **_#up_** Updates your passive modifiers. This happens automatically when changing zones, but do it if you invest passive points and don't plan on changing zones any time soon.
 * **_#merchants_** Displays the time til the next merchant stock refresh and randomization.
