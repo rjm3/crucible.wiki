@@ -1,7 +1,7 @@
 # _Advanced Play Guide_
 
 ## _Introduction_
-Welcome to Crucible RPG!
+**Welcome to Crucible RPG!**
 
 For those of you familiar with Tribes RPG, be warned that Crucible is radically different from every other TRPG variant to date and only superficially resembles traditional TRPG.
 
