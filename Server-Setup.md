@@ -10,3 +10,4 @@ If you want to just host and jump into a server to look around, there is just a 
 * $WSHeight = "1080";
 6. Startup Tribes using the mod shortcut and create a New Character or use the TEST character
 7. Host mission **_crucible_forest_** under Mission Type **_CRUDEV_**
+8. Check the **[[Play Guide]]** for some basic information on playing Crucible
