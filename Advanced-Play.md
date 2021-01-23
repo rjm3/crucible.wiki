@@ -1,6 +1,6 @@
 # _Advanced Play Guide_
 
-This Guide was Provided by Draggun and may have a few things out of date
+Much thanks to **_Draggun_** for writing up this guide, it covers a lot. Some things were out of date so put some edits in.
 
 ## _Table Of Contents_
 * [Introduction](#introduction)
