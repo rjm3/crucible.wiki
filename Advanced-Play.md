@@ -140,3 +140,26 @@ For **_Smithing_**, which results in **_Armors_**, **_Physical Weapons_**, and t
 
 Crafting and Smithing materials are received when salvaging items. Select the item in your **_Backpack_** and then **_Salvage_** it. Items must be QL8 to have a chance to grant materials, and at least QL16 for guaranteed materials. You can **_#salvageall_** to salvage everything in your backpack that is salvageable. Everything, except items on your No Sale list.
 
+## _Tiers, Integrity, and Rarity_
+Tiers add an additional layer of complexity to item randomization. We'll use two-handed Slashing weapons as an example:
+
+* **_Giant Sword_**
+* **_Flamberge_**
+* **_Crystal Sword_**
+* **_War Sword_**
+* **_Great Sword_**
+
+Each of these weapons is cosmetically different, has a 3 second swing speed, and requires the **_Slashing_** skill. That list is "worst" to "best" ordered from top to bottom. Each step up the tier increases the rolls of any given mod by **_5%_**, as well as the potential implicit roll and its base damage stats. A Giant Sword might roll a **_100% Increased Damage_** explicit mod, but a Great Sword with the same roll would receive **_120% Increased Damage_** for being four **_Tiers_** higher (5% each tier). Generally speaking, low-tier items are trash but the top one to three (or even five depending on big the range is) are potentially worth keeping and crafting.
+
+**_Integrity_** is a value that ranges from **_0%_** to **_30%_** on an item. 1% integrity equates to **_1% increase_** on all of an item's mods, both **_Explicit_** and **_Implicit_**. Some items drop with integrity, but you might want to raise the integrity of an item yourself by using an appropriate item:
+
+* **_Sharpening Stone_** All weapons except staves and wands
+* **_Magic Stone_** Staves and wands
+* **_Piece of Cloth_** Resist-based / INT gear
+* **_Armour Scrap_** Armor-based / STR gear
+* **_Spool of Thread_** Evasion-based / DEX gear
+
+**_Rarity_** is yet another impactor of the rolls on item modifiers. As with basetype tiers, each step up in rarity increases all explicit and implicit rolls on an item by 5%. Items may drop at any of these rarities or they may be forced to a higher rarity with a **_Relic_** – see the next section for more details on Relics.
+
+
+
